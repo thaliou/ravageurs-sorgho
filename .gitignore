@@ -1,0 +1,11 @@
+# Photos du jeu de données : licences souvent inconnues, à ne pas publier
+data/clean/
+data/raw/
+data/a_trier*/
+data/rejet/
+data/doublons/
+data/calibration/
+data/sources/
+# Modèles : voir le dépôt sorghoscan
+*.keras
+.ipynb_checkpoints/

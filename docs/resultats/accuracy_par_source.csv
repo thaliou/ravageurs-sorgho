@@ -1,0 +1,7 @@
+classe,famille,images,bonnes,accuracy
+1_pucerons_fumagine,dataset public,18,18,1.0
+1_pucerons_fumagine,web,4,2,0.5
+2_chenille_legionnaire,web,7,7,1.0
+3_foreurs_tige,web,8,8,1.0
+7_saine,dataset public,55,53,0.964
+7_saine,web,5,5,1.0

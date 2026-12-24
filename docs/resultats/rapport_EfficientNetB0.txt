@@ -1,0 +1,10 @@
+                        precision    recall  f1-score   support
+
+   1_pucerons_fumagine      0.952     0.909     0.930        22
+2_chenille_legionnaire      0.875     1.000     0.933         7
+        3_foreurs_tige      0.889     1.000     0.941         8
+               7_saine      0.983     0.967     0.975        60
+
+              accuracy                          0.959        97
+             macro avg      0.925     0.969     0.945        97
+          weighted avg      0.961     0.959     0.959        97
